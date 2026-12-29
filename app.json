@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "VYBZ",
+    "slug": "vybz-social",
+    "scheme": "vybz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourstudio.vybz"
+    },
+    "android": {
+      "package": "com.yourstudio.vybz"
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    }
+  }
+}
